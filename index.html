@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Logic Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header>
+            <h1>🎯 Digital Logic Practice</h1>
+            <div id="progress">
+                <span id="questionCount">0/5</span>
+                <span id="accuracy">Accuracy: 0%</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main id="mainContent">
+            <!-- Question will appear here -->
+        </main>
+
+        <!-- Dashboard (hidden by default) -->
+        <div id="dashboard" style="display: none;">
+            <div class="dashboard-content">
+                <h2>📊 Your Progress</h2>
+                <div id="dashboardStats"></div>
+                <button onclick="closeDashboard()">Close</button>
+                <button onclick="resetProgress()" style="background:#f44336;color:white;">Reset</button>
+            </div>
+        </div>
+
+        <!-- Dashboard Button -->
+        <button id="dashboardBtn" onclick="toggleDashboard()">📊 Dashboard</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
